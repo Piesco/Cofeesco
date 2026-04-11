@@ -49,7 +49,7 @@ namespace Madd.Views.Forms
 
         private void dashboardToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            panelContent.Controls.Clear();
+            panelContent.Controls.Clear();  
             panelContent.Controls.Add(new DashboardPanel());
         }
 

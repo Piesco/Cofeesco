@@ -35,5 +35,17 @@ namespace Madd
         {
 
         }
+
+        private void splitContainer1_Panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            SignupForm signupForm = new SignupForm();
+            signupForm.Show();
+            this.Hide();
+        }
     }
 }

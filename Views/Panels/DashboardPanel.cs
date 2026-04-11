@@ -31,5 +31,10 @@ namespace Madd.Views.Panels
         {
 
         }
+
+        private void counterMember_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

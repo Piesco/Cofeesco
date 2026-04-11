@@ -63,6 +63,46 @@ namespace Madd.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _1faf4a28ee3289de9ca98930476ab9ab {
+            get {
+                object obj = ResourceManager.GetObject("1faf4a28ee3289de9ca98930476ab9ab", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _1faf4a28ee3289de9ca98930476ab9ab__1_ {
+            get {
+                object obj = ResourceManager.GetObject("1faf4a28ee3289de9ca98930476ab9ab (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _1faf4a28ee3289de9ca98930476ab9ab__1_1 {
+            get {
+                object obj = ResourceManager.GetObject("1faf4a28ee3289de9ca98930476ab9ab (1)1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _971672cdcd5af25b8a4ab33ce477da99__1_ {
+            get {
+                object obj = ResourceManager.GetObject("971672cdcd5af25b8a4ab33ce477da99 (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Cozy_Up_with_Poesie_of_Smed__A_Signature_Small_Batch_Coffee_Blend_Experience {
             get {
                 object obj = ResourceManager.GetObject("Cozy Up with Poesie of Smed_ A Signature Small-Batch Coffee Blend Experience", resourceCulture);
@@ -73,9 +113,29 @@ namespace Madd.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_ky0tlvky0tlvky0t__1_ {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_ky0tlvky0tlvky0t (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Gemini_Generated_Image_nt9i71nt9i71nt9i {
             get {
                 object obj = ResourceManager.GetObject("Gemini_Generated_Image_nt9i71nt9i71nt9i", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_z563k3z563k3z563__1_ {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_z563k3z563k3z563 (1)", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

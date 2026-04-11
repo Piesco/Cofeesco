@@ -43,20 +43,20 @@
             button1 = new Button();
             button2 = new Button();
             panel1 = new Panel();
-            label7 = new Label();
-            label8 = new Label();
-            label9 = new Label();
-            label10 = new Label();
-            label12 = new Label();
-            label13 = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            textBox4 = new TextBox();
-            textBox5 = new TextBox();
-            textBox6 = new TextBox();
-            button3 = new Button();
             button4 = new Button();
+            button3 = new Button();
+            textBox6 = new TextBox();
+            textBox5 = new TextBox();
+            textBox4 = new TextBox();
+            textBox3 = new TextBox();
+            textBox2 = new TextBox();
+            textBox1 = new TextBox();
+            label13 = new Label();
+            label12 = new Label();
+            label10 = new Label();
+            label9 = new Label();
+            label8 = new Label();
+            label7 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -85,6 +85,7 @@
             // 
             // pictureBox2
             // 
+            pictureBox2.Image = Properties.Resources.Gemini_Generated_Image_z563k3z563k3z563__1_;
             pictureBox2.Location = new Point(174, 79);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(125, 97);
@@ -93,6 +94,7 @@
             // 
             // pictureBox3
             // 
+            pictureBox3.BackgroundImage = Properties.Resources.Gemini_Generated_Image_ky0tlvky0tlvky0t__1_;
             pictureBox3.Location = new Point(324, 79);
             pictureBox3.Name = "pictureBox3";
             pictureBox3.Size = new Size(125, 97);
@@ -101,6 +103,7 @@
             // 
             // pictureBox5
             // 
+            pictureBox5.BackgroundImage = Properties.Resources._971672cdcd5af25b8a4ab33ce477da99__1_;
             pictureBox5.Location = new Point(475, 79);
             pictureBox5.Name = "pictureBox5";
             pictureBox5.Size = new Size(125, 97);
@@ -109,6 +112,7 @@
             // 
             // pictureBox6
             // 
+            pictureBox6.BackgroundImage = (Image)resources.GetObject("pictureBox6.BackgroundImage");
             pictureBox6.Location = new Point(624, 79);
             pictureBox6.Name = "pictureBox6";
             pictureBox6.Size = new Size(125, 97);
@@ -201,101 +205,15 @@
             panel1.Size = new Size(333, 341);
             panel1.TabIndex = 12;
             // 
-            // label7
+            // button4
             // 
-            label7.AutoSize = true;
-            label7.Location = new Point(12, 9);
-            label7.Name = "label7";
-            label7.Size = new Size(46, 20);
-            label7.TabIndex = 13;
-            label7.Text = "Menu";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Location = new Point(12, 53);
-            label8.Name = "label8";
-            label8.Size = new Size(65, 20);
-            label8.TabIndex = 14;
-            label8.Text = "Quantity";
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Location = new Point(12, 98);
-            label9.Name = "label9";
-            label9.Size = new Size(41, 20);
-            label9.TabIndex = 15;
-            label9.Text = "Price";
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Location = new Point(12, 143);
-            label10.Name = "label10";
-            label10.Size = new Size(71, 20);
-            label10.TabIndex = 16;
-            label10.Text = "Sub Total";
-            // 
-            // label12
-            // 
-            label12.AutoSize = true;
-            label12.Location = new Point(12, 190);
-            label12.Name = "label12";
-            label12.Size = new Size(30, 20);
-            label12.TabIndex = 17;
-            label12.Text = "Tax";
-            // 
-            // label13
-            // 
-            label13.AutoSize = true;
-            label13.Location = new Point(12, 240);
-            label13.Name = "label13";
-            label13.Size = new Size(42, 20);
-            label13.TabIndex = 18;
-            label13.Text = "Total";
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(129, 9);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(190, 27);
-            textBox1.TabIndex = 19;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(129, 53);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(190, 27);
-            textBox2.TabIndex = 20;
-            // 
-            // textBox3
-            // 
-            textBox3.Location = new Point(129, 98);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(190, 27);
-            textBox3.TabIndex = 21;
-            // 
-            // textBox4
-            // 
-            textBox4.Location = new Point(129, 143);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(190, 27);
-            textBox4.TabIndex = 22;
-            // 
-            // textBox5
-            // 
-            textBox5.Location = new Point(129, 190);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(190, 27);
-            textBox5.TabIndex = 23;
-            // 
-            // textBox6
-            // 
-            textBox6.Location = new Point(129, 240);
-            textBox6.Name = "textBox6";
-            textBox6.Size = new Size(190, 27);
-            textBox6.TabIndex = 24;
+            button4.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button4.Location = new Point(202, 291);
+            button4.Name = "button4";
+            button4.Size = new Size(117, 36);
+            button4.TabIndex = 25;
+            button4.Text = "Button4";
+            button4.UseVisualStyleBackColor = true;
             // 
             // button3
             // 
@@ -307,15 +225,101 @@
             button3.Text = "Button3";
             button3.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // textBox6
             // 
-            button4.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button4.Location = new Point(202, 291);
-            button4.Name = "button4";
-            button4.Size = new Size(117, 36);
-            button4.TabIndex = 25;
-            button4.Text = "Button4";
-            button4.UseVisualStyleBackColor = true;
+            textBox6.Location = new Point(129, 240);
+            textBox6.Name = "textBox6";
+            textBox6.Size = new Size(190, 27);
+            textBox6.TabIndex = 24;
+            // 
+            // textBox5
+            // 
+            textBox5.Location = new Point(129, 190);
+            textBox5.Name = "textBox5";
+            textBox5.Size = new Size(190, 27);
+            textBox5.TabIndex = 23;
+            // 
+            // textBox4
+            // 
+            textBox4.Location = new Point(129, 143);
+            textBox4.Name = "textBox4";
+            textBox4.Size = new Size(190, 27);
+            textBox4.TabIndex = 22;
+            // 
+            // textBox3
+            // 
+            textBox3.Location = new Point(129, 98);
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(190, 27);
+            textBox3.TabIndex = 21;
+            // 
+            // textBox2
+            // 
+            textBox2.Location = new Point(129, 53);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(190, 27);
+            textBox2.TabIndex = 20;
+            // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(129, 9);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(190, 27);
+            textBox1.TabIndex = 19;
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Location = new Point(12, 240);
+            label13.Name = "label13";
+            label13.Size = new Size(42, 20);
+            label13.TabIndex = 18;
+            label13.Text = "Total";
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Location = new Point(12, 190);
+            label12.Name = "label12";
+            label12.Size = new Size(30, 20);
+            label12.TabIndex = 17;
+            label12.Text = "Tax";
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Location = new Point(12, 143);
+            label10.Name = "label10";
+            label10.Size = new Size(71, 20);
+            label10.TabIndex = 16;
+            label10.Text = "Sub Total";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Location = new Point(12, 98);
+            label9.Name = "label9";
+            label9.Size = new Size(41, 20);
+            label9.TabIndex = 15;
+            label9.Text = "Price";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Location = new Point(12, 53);
+            label8.Name = "label8";
+            label8.Size = new Size(65, 20);
+            label8.TabIndex = 14;
+            label8.Text = "Quantity";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Location = new Point(12, 9);
+            label7.Name = "label7";
+            label7.Size = new Size(46, 20);
+            label7.TabIndex = 13;
+            label7.Text = "Menu";
             // 
             // TransactionForm
             // 

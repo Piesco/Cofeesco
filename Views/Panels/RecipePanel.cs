@@ -21,5 +21,10 @@ namespace Madd.Views.Panels
         {
 
         }
+
+        private void RecipePanel_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

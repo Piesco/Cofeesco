@@ -68,6 +68,7 @@
             splitContainer1.Panel2.Controls.Add(textBox2);
             splitContainer1.Panel2.Controls.Add(textBox1);
             splitContainer1.Panel2.Controls.Add(label1);
+            splitContainer1.Panel2.Paint += splitContainer1_Panel2_Paint;
             splitContainer1.Size = new Size(914, 600);
             splitContainer1.SplitterDistance = 498;
             splitContainer1.SplitterWidth = 5;
@@ -116,6 +117,7 @@
             button2.TabIndex = 6;
             button2.Text = "SignUp";
             button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
             // 
             // button1
             // 
@@ -200,7 +202,6 @@
         private TextBox textBox1;
         private Button button1;
         private Button button2;
-        private Label label5;
         private TextBox textBox3;
     }
 }
